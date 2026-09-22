@@ -12,9 +12,9 @@ license = "MIT"
 [dependencies]
 anyhow = "1"
 async-trait = "0.1"
-cdk-common = { git = "https://github.com/hedwig-corp/cdk", rev = "d7f127a66694987a101e07b9f0763824ba7a3471", default-features = false, features = ["mint", "grpc"] }
-cdk-payment-processor = { git = "https://github.com/hedwig-corp/cdk", rev = "d7f127a66694987a101e07b9f0763824ba7a3471", default-features = false }
-cdk-ldk-server = { git = "https://github.com/hedwig-corp/cdk", rev = "d7f127a66694987a101e07b9f0763824ba7a3471" }
+cdk-common = { git = "https://github.com/hedwig-corp/cdk", rev = "c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc", default-features = false, features = ["mint", "grpc"] }
+cdk-payment-processor = { git = "https://github.com/hedwig-corp/cdk", rev = "c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc", default-features = false }
+cdk-ldk-server = { git = "https://github.com/hedwig-corp/cdk", rev = "c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc" }
 serde = { version = "1", features = ["derive"] }
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal"] }
 tracing = "0.1"

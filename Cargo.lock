@@ -311,7 +311,7 @@ checksum = "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04"
 [[package]]
 name = "cashu"
 version = "0.18.0-rc.3"
-source = "git+https://github.com/hedwig-corp/cdk?rev=d7f127a66694987a101e07b9f0763824ba7a3471#d7f127a66694987a101e07b9f0763824ba7a3471"
+source = "git+https://github.com/hedwig-corp/cdk?rev=c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc#c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc"
 dependencies = [
  "bitcoin",
  "cbor-diag",
@@ -364,7 +364,7 @@ dependencies = [
 [[package]]
 name = "cdk-common"
 version = "0.18.0-rc.3"
-source = "git+https://github.com/hedwig-corp/cdk?rev=d7f127a66694987a101e07b9f0763824ba7a3471#d7f127a66694987a101e07b9f0763824ba7a3471"
+source = "git+https://github.com/hedwig-corp/cdk?rev=c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc#c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -394,7 +394,7 @@ dependencies = [
 [[package]]
 name = "cdk-http-client"
 version = "0.18.0-rc.3"
-source = "git+https://github.com/hedwig-corp/cdk?rev=d7f127a66694987a101e07b9f0763824ba7a3471#d7f127a66694987a101e07b9f0763824ba7a3471"
+source = "git+https://github.com/hedwig-corp/cdk?rev=c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc#c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc"
 dependencies = [
  "async-trait",
  "bitreq",
@@ -421,7 +421,7 @@ dependencies = [
 [[package]]
 name = "cdk-ldk-server"
 version = "0.18.0-rc.3"
-source = "git+https://github.com/hedwig-corp/cdk?rev=d7f127a66694987a101e07b9f0763824ba7a3471#d7f127a66694987a101e07b9f0763824ba7a3471"
+source = "git+https://github.com/hedwig-corp/cdk?rev=c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc#c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc"
 dependencies = [
  "async-trait",
  "bitcoin",
@@ -453,7 +453,7 @@ dependencies = [
 [[package]]
 name = "cdk-payment-processor"
 version = "0.18.0-rc.3"
-source = "git+https://github.com/hedwig-corp/cdk?rev=d7f127a66694987a101e07b9f0763824ba7a3471#d7f127a66694987a101e07b9f0763824ba7a3471"
+source = "git+https://github.com/hedwig-corp/cdk?rev=c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc#c3d9744b872c2e6d1e7dbf2507c2b6d7e09654cc"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -1440,9 +1440,10 @@ checksum = "bbd2bcb4c963f2ddae06a2efc7e9f3591312473c50c6685e1f298068316e66fe"
 [[package]]
 name = "ldk-server-client"
 version = "0.1.0"
-source = "git+https://github.com/lightningdevkit/ldk-server?rev=50fe7523be3529d86bfee0dfc35df9a52aca7310#50fe7523be3529d86bfee0dfc35df9a52aca7310"
+source = "git+https://github.com/lightningdevkit/ldk-server?rev=1f89528b89a02bd5277867b59b3a5a1e790d5dbd#1f89528b89a02bd5277867b59b3a5a1e790d5dbd"
 dependencies = [
  "bitcoin_hashes 0.14.101",
+ "hex-conservative 0.2.2",
  "hyper 0.14.32",
  "hyper-rustls",
  "ldk-server-grpc",
@@ -1455,7 +1456,7 @@ dependencies = [
 [[package]]
 name = "ldk-server-grpc"
 version = "0.1.0"
-source = "git+https://github.com/lightningdevkit/ldk-server?rev=50fe7523be3529d86bfee0dfc35df9a52aca7310#50fe7523be3529d86bfee0dfc35df9a52aca7310"
+source = "git+https://github.com/lightningdevkit/ldk-server?rev=1f89528b89a02bd5277867b59b3a5a1e790d5dbd#1f89528b89a02bd5277867b59b3a5a1e790d5dbd"
 dependencies = [
  "bytes",
  "http 1.4.2",
