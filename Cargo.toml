@@ -6,15 +6,16 @@ description = "CDK gRPC payment processor backed by an external ldk-server daemo
 license = "MIT"
 
 # All cdk crates come from the same git revision so cdk-common types unify.
+# That revision speaks macaroons to ldk-server, not HMAC API keys.
 # This binary is never published to crates.io, so git dependencies are fine
 # (that is the whole point of the payment-processor architecture: cdk-mintd
 # only needs the published cdk-payment-processor client).
 [dependencies]
 anyhow = "1"
 async-trait = "0.1"
-cdk-common = { git = "https://github.com/hedwig-corp/cdk", rev = "d7f127a66694987a101e07b9f0763824ba7a3471", default-features = false, features = ["mint", "grpc"] }
-cdk-payment-processor = { git = "https://github.com/hedwig-corp/cdk", rev = "d7f127a66694987a101e07b9f0763824ba7a3471", default-features = false }
-cdk-ldk-server = { git = "https://github.com/hedwig-corp/cdk", rev = "d7f127a66694987a101e07b9f0763824ba7a3471" }
+cdk-common = { git = "https://github.com/hedwig-corp/cdk", rev = "35bcd67c87412d8b2f63ba9d8ea17cb893af4a11", default-features = false, features = ["mint", "grpc"] }
+cdk-payment-processor = { git = "https://github.com/hedwig-corp/cdk", rev = "35bcd67c87412d8b2f63ba9d8ea17cb893af4a11", default-features = false }
+cdk-ldk-server = { git = "https://github.com/hedwig-corp/cdk", rev = "35bcd67c87412d8b2f63ba9d8ea17cb893af4a11" }
 serde = { version = "1", features = ["derive"] }
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal"] }
 tracing = "0.1"

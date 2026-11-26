@@ -19,7 +19,7 @@ cdk-mintd (stock upstream, feature: grpc-processor)
    │  gRPC :50071   (CDK payment processor protocol)
    ▼
 cdk-ldk-server-processor   ← this repo
-   │  gRPC+TLS :3536 (ldk-server protocol, API-key auth)
+   │  gRPC+TLS :3536 (ldk-server protocol, macaroon auth)
    ▼
 ldk-server (lightningdevkit/ldk-server)
 ```
@@ -28,7 +28,7 @@ ldk-server (lightningdevkit/ldk-server)
 
 ```bash
 export LDK_SERVER_ADDR=127.0.0.1:3536        # ldk-server gRPC address (no scheme)
-export LDK_SERVER_API_KEY=<hmac api key>     # from ldk-server's api_key file
+export LDK_SERVER_MACAROON=<hex v2 macaroon> # reusable admin.macaroon contents
 export LDK_SERVER_TLS_CERT=/path/to/tls.crt  # PEM cert to pin
 cargo run --release
 ```
@@ -54,7 +54,7 @@ All configuration is via environment variables:
 | Variable | Required | Default | Description |
 |---|---|---|---|
 | `LDK_SERVER_ADDR` | ✅ | — | ldk-server gRPC address, e.g. `127.0.0.1:3536` |
-| `LDK_SERVER_API_KEY` | ✅ | — | HMAC API key expected by ldk-server |
+| `LDK_SERVER_MACAROON` | ✅ | — | Hex-encoded reusable v2 macaroon. HMAC API keys are rejected |
 | `LDK_SERVER_TLS_CERT` | ✅ | — | Path to PEM-encoded TLS certificate to pin |
 | `SERVER_PORT` | | `50071` | Port this processor listens on (see note on port conflicts below) |
 | `FEE_RESERVE_MIN_SAT` | | `2` | Absolute fee reserve for melt quotes |

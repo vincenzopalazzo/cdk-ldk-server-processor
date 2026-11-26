@@ -46,7 +46,7 @@ ldk-server daemon (lightningdevkit/ldk-server, with our
 ## Config (env)
 
 - `LDK_SERVER_ADDR` (e.g. `65.108.246.14:3536`)
-- `LDK_SERVER_API_KEY` (HMAC key from ldk-server api_key file)
+- `LDK_SERVER_MACAROON` (hex-encoded reusable v2 macaroon, not an HMAC API key)
 - `LDK_SERVER_TLS_CERT` (path to PEM cert to pin)
 - `SERVER_PORT` (default 50071)
 - `FEE_RESERVE_MIN_SAT` (default 2), `FEE_RESERVE_PERCENT` (default 0.01)
