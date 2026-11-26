@@ -30,7 +30,7 @@ async fn main() -> Result<()> {
 
     let ldk_cfg = LdkServerConfig::new(
         cfg.ldk_server_addr.clone(),
-        cfg.ldk_server_api_key.clone(),
+        cfg.ldk_server_macaroon.clone(),
         cert_pem,
         cfg.fee_reserve(),
     )
